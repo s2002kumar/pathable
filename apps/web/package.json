@@ -20,7 +20,7 @@
     "test:e2e:fullstack": "playwright test --config=playwright.fullstack.config.ts"
   },
   "dependencies": {
-    "@fontsource-variable/inter": "5.3.0",
+    "@fontsource-variable/inter": "5.3.1",
     "@fontsource-variable/jetbrains-mono": "5.3.0",
     "@pathable/contracts": "workspace:*",
     "maplibre-gl": "6.7.0",
